@@ -25,6 +25,7 @@ Aws all services
 
 13. cloudwatch --> monitoring tool/service in aws
 
+14. cloudtrail --> monitor user activity.
 
 15. Elastic Benstalk -->
 
