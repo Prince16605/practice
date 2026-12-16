@@ -1,0 +1,37 @@
+Aws all services
+
+1.  Ec2 --> EC2 is an AWS service that provides resizable virtual servers.(elastic compute cloud)
+
+2.  LOAD BALANCING --> A Load Balancer distributes incoming traffic across multiple backend servers.
+
+3.  AUTO SCALLING--> It automatically adjusts the number of EC2 instances according to demand.
+
+4.  EBS --> to increase storage of instance (elastic block store)
+
+5.  EFS --> to sync a diratries of instances (elastic file system)
+
+6.  SNS --> SNS is a managed publish/subscribe messaging service.(simple notification service)
+
+7.  S3 --> Amazon S3 (Simple Storage Service) is mainly used for storing and managing data/files in the cloud.
+
+8.  RDS --> Amazon RDS (Relational Database Service) is an AWS service used to create, manage, and run relational databases in the cloud without manually managing the database server.
+
+9.  IAM --> AWS IAM (Identity and Access Management) is used to control who can access AWS resources and what actions they are allowed to perform.
+
+10. LIGHTSAIL --> Amazon Lightsail is an AWS service designed to make it easy and quick to launch simple cloud applications, websites, and virtual servers.
+
+11. ROUTE53 --> Amazon Route 53 is a highly available and scalable DNS service used for domain name registration, DNS management, health checks, and routing users to applications or AWS                   resources.
+
+12. ELASTIC BENSTALK -->AWS Elastic Beanstalk is a managed application deployment service that allows developers to deploy, manage, and scale web applications while AWS handles much of the underlying infrastructure.
+
+13. cloudwatch --> monitoring tool/service in aws
+
+14. cloudtrail-->
+
+15. Elastic Benstalk -->
+
+16. Lambda -->
+
+17. VPC -->
+
+
