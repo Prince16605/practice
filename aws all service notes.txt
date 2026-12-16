@@ -9,7 +9,7 @@ Aws all services
 4.  EBS --> to increase storage of instance (elastic block st
 5.  EFS --> to sync a diratries of instances (elastic file system)
 
-6.  SNS --> SNS is a managed publish/subscribe messaging service.(simple notification service)
+6.  SNS --> SNS is a managed publish/subscribe messaging service.
 
 7.  S3 --> Amazon S3 (Simple Storage Service) is mainly used for storing and managing data/files in the cloud.
 
