@@ -2,7 +2,7 @@ Aws all services
 
 1.  Ec2 --> EC2 is an AWS service that provides resizable virtual servers.(elastic compute cloud)
 
-2.  LOAD BALANCING --> A Load Balancer distributes incoming traffic across multiple backend servers.
+2.  LOAD BALANCING --> A Load Balancer distributes incoming traffic across multiple backend servers
 
 3.  AUTO SCALLING--> It automatically adjusts the number of EC2 instances according to demand.
 
@@ -19,7 +19,7 @@ Aws all services
 
 10. LIGHTSAIL --> Amazon Lightsail is an AWS service designed to make it easy and quick to launch simple cloud applications, websites, and virtual servers.
 
-11. ROUTE53 --> Amazon Route 53 is a highly available and scalable DNS service used for domain name registration, DNS management, health checks, and routing users to applications or AWS                   resources.
+11. ROUTE53 --> Amazon Route 53 is a highly available and scalable DNS service used for domain name registration, DNS management, health checks, and routing users to applications or AWS                   resources
 
 12. ELASTIC BENSTALK -->AWS Elastic Beanstalk is a managed application deployment service that allows developers to deploy, manage, and scale web applications while AWS handles much of the underlying infrastructure.
 
