@@ -6,8 +6,7 @@ Aws all services
 
 3.  AUTO SCALLING--> It automatically adjusts the number of EC2 instances according to demand.
 
-4.  EBS --> to increase storage of instance (elastic block store)
-
+4.  EBS --> to increase storage of instance (elastic block st
 5.  EFS --> to sync a diratries of instances (elastic file system)
 
 6.  SNS --> SNS is a managed publish/subscribe messaging service.(simple notification service)
